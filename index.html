@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Crypto Bounty Aggregator — Live Bug Bounties, Audit Contests & Crypto Bounties</title>
-<meta name="description" content="Single-page live aggregator of crypto bug bounties, audit competitions, hackathons and Algora bounties — scanned from HackenProof, Immunefi, Sherlock, Cantina, Code4rena, Bountycaster, Dework, Zealy, Algora and more.">
+<title>Crypto Bounty Aggregator — Updated Dec 2026: Bug Bounties, Audit Contests & Crypto Bounties</title>
+<meta name="description" content="Single-page aggregator of crypto bug bounties, audit competitions, hackathons and Algora bounties — refreshed 3 Dec 2026; older listings scanned 7-8 Nov 2026. Always verify status on the platform before submitting.">
 <style>
 :root{--bg:#0b0e14;--card:#131824;--card2:#1a2130;--tx:#e6eaf2;--mut:#8b93a7;--acc:#22d3a5;--acc2:#6c8cff;--warn:#f5b944;--hot:#ff5d73;--bd:#232c3f}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -65,7 +65,7 @@ button.cta:hover{filter:brightness(1.1)}
 </header>
 
 <div class="leadbox">
-  <p>🔎 <b>How to use:</b> filter by category / KYC / urgency, sort by reward. Click any listing to open the official program page. Data scanned 7–8 Nov 2026 — always verify status on the platform before submitting.</p>
+  <p>🔎 <b>How to use:</b> filter by category / KYC / urgency, sort by reward. Click any listing to open the official program page. New listings verified 3 Dec 2026; older listings scanned 7–8 Nov 2026 — always verify status on the platform before submitting.</p>
   <button class="cta" onclick="copyTop()">📋 Copy top 5 plan</button>
 </div>
 
@@ -91,7 +91,7 @@ button.cta:hover{filter:brightness(1.1)}
 <div class="list" id="list"></div>
 
 <div class="foot">
-  Aggregated 2026-11-07/08 from: HackenProof · Immunefi · Sherlock · Cantina · Code4rena · Across (self-hosted) · Bountycaster · Dework/Zealy/Galxe · Algora · Devpost.<br>
+  Aggregated 2026-11-07/08, refreshed 2026-12-03 from: HackenProof · Immunefi · Sherlock · Cantina · Code4rena · Across (self-hosted) · Bountycaster · Dework/Zealy/Galxe · Algora · Devpost.<br>
   Built by <a href="https://github.com/Fuma2514">Fuma</a> · Single-file static page — no tracking, no JS frameworks, ~15KB.<br>
   <span id="stamp"></span>
 </div>
@@ -99,10 +99,15 @@ button.cta:hover{filter:brightness(1.1)}
 
 <script>
 const DATA=[
+{n:"Chainlink Bug Bounty",cat:"Smart Contract",plat:"Immunefi",rew:3000000,rews:"up to $3,000,000 (SC Critical min $100k)",kyc:true,dead:"Rolling",live:1,url:"https://immunefi.com/bug-bounty/chainlink/",note:"Verified live 3 Dec 2026 on Immunefi. KYC/KYB before payout, PoC required for all severities. CCIP, CCTP, VRF in scope.",d:"2026-12-03"},
+{n:"Scroll Bug Bounty",cat:"Smart Contract",plat:"Sherlock",rew:1000000,rews:"up to $1,000,000",kyc:false,dead:"Rolling",live:0,url:"https://audits.sherlock.xyz",note:"Verified 3 Dec 2026 from secondary sources — Sherlock was migrating until 3 Dec 12:00 UTC. Re-verify max + scope on Sherlock after migration.",d:"2026-12-03"},
+{n:"Moonwell Bug Bounty",cat:"Smart Contract",plat:"Sherlock",rew:250000,rews:"up to $250,000",kyc:false,dead:"Rolling",live:0,url:"https://audits.sherlock.xyz",note:"Verified 3 Dec 2026 from secondary sources — Sherlock was migrating until 3 Dec 12:00 UTC. Re-verify max + scope on Sherlock after migration.",d:"2026-12-03"},
+{n:"Satlayer Bug Bounty",cat:"Smart Contract",plat:"Sherlock",rew:200000,rews:"up to $200,000",kyc:false,dead:"Rolling",live:0,url:"https://audits.sherlock.xyz",note:"Verified 3 Dec 2026 from secondary sources — Sherlock was migrating until 3 Dec 12:00 UTC. Re-verify max + scope on Sherlock after migration.",d:"2026-12-03"},
+{n:"Puffer Bug Bounty",cat:"Smart Contract",plat:"Sherlock",rew:100000,rews:"up to $100,000",kyc:false,dead:"Rolling",live:0,url:"https://audits.sherlock.xyz",note:"Verified 3 Dec 2026 from secondary sources — Sherlock was migrating until 3 Dec 12:00 UTC. Re-verify max + scope on Sherlock after migration.",d:"2026-12-03"},
 {n:"LayerZero Bug Bounty",cat:"Smart Contract",plat:"Immunefi",rew:3500000,rews:"up to $3.5M (min $250k crit, G1)",kyc:true,dead:"Rolling",live:0,url:"https://immunefi.com/bug-bounty/layerzero/",note:"Primacy of Impact. DVN/executor config, OApp receive path, cross-chain replay. Group-1 chains = the money. Heavily farmed — needs novel angle.",d:"2026-10-29"},
 {n:"Across Protocol Bug Bounty",cat:"Smart Contract",plat:"Self-hosted (email)",rew:1000000,rews:"Critical up to $1,000,000 / Low $250",kyc:false,dead:"Rolling",live:0,url:"https://docs.across.to/introduction/bug-bounty",note:"Email-only (bugs@across.to) = less competition. Off-chain code, relayer bots & frontend IN scope — rare. Recon: SpokePool/HubPool reconciliation, intent settlement.",d:"2026-11-08"},
 {n:"deBridge Bug Bounty",cat:"Smart Contract",plat:"Immunefi",rew:200000,rews:"Critical $200k flat / High $40k / Med $5k",kyc:false,dead:"Rolling",live:0,url:"https://immunefi.com/bug-bounty/debridge/",note:"Flat payouts, clear 5%-TVL thresholds, tight exclusion list. Recon: DLA validator consensus, claimer flows, deAsset mint vs collateral.",d:"2026-10-07"},
-{n:"Plether Audit Competition",cat:"Audit Contest",plat:"Immunefi",rew:80000,rews:"$80,000 USDC ($56k primary)",kyc:false,dead:"2026-11-16 10:00 UTC",live:1,url:"https://immunefi.com/audit-competition/plether/",note:"ONLY live audit contest on Immunefi. 21.4k nSLOC Solidity perps @commit a82d4fe. One valid bug (even Low) unlocks full pool. Foundry PoC required. Payout Dec 18.",d:"2026-11-08"},
+{n:"Plether Audit Competition",cat:"Audit Contest",plat:"Immunefi",rew:80000,rews:"$80,000 USDC ($56k primary)",kyc:false,dead:"2026-11-16 10:00 UTC",live:0,url:"https://immunefi.com/audit-competition/plether/",note:"Ended 16 Nov 2026. Was the only live audit contest on Immunefi. 21.4k nSLOC Solidity perps @commit a82d4fe. One valid bug (even Low) unlocks full pool. Foundry PoC required. Payout Dec 18.",d:"2026-11-08"},
 {n:"Citrea Web & Apps",cat:"Web",plat:"HackenProof",rew:25000,rews:"up to $25,000",kyc:true,dead:"Rolling",live:0,url:"https://hackenproof.com/programs",note:"4 targets: bridge.citrea.xyz, batch-explorer, docs, explorer.mainnet. bridge host unreachable from datacenter IP — retry via browser.",d:"2026-11-08"},
 {n:"Cetus Web",cat:"Web",plat:"HackenProof",rew:10000,rews:"up to $10,000",kyc:true,dead:"Rolling",live:0,url:"https://hackenproof.com/programs",note:"Widest scope: *.cetus.zone wildcard. ⚠ Finding F1: archive.cetus.zone suspected Netlify takeover (unconfirmed). Recon: app JS bundles → IDOR/SSRF.",d:"2026-11-08"},
 {n:"Whitechain Bug Bounty",cat:"Smart Contract",plat:"HackenProof",rew:10000,rews:"Critical $10k / High $5k / Med $2k / Low $200",kyc:false,dead:"Rolling",live:0,url:"https://hackenproof.com/programs",note:"New L1, live 30 Oct, 100 submissions $0 paid = bugs unreported. Bridge addresses found in repo branches; review OP-stack config diffs (guardian roles, withdrawal delay).",d:"2026-11-07"},
@@ -115,8 +120,8 @@ const DATA=[
 {n:"Algora: starbasedb#71 — Vitest coverage",cat:"Dev Bounty",plat:"Algora (GitHub)",rew:250,rews:"$250",kyc:false,dead:"Claim: /attempt",live:0,url:"https://github.com/outerbase/starbasedb/issues/71",note:"TypeScript. 16 tests already written by us; PR draft. Competitive (many /attempts).",d:"2026-11-07"},
 {n:"Algora: scratchdata#170 — UI for DB connections",cat:"Dev Bounty",plat:"Algora (GitHub)",rew:150,rews:"$150",kyc:false,dead:"Claim: /attempt",live:0,url:"https://github.com/scratchdata/scratchdata/issues/170",note:"SvelteKit UI. Only ~3 /attempts → relatively open.",d:"2026-11-07"},
 {n:"Algora: revertinc#551/#372 — Workable & Workday integrations",cat:"Dev Bounty",plat:"Algora (GitHub)",rew:200,rews:"$100 × 2",kyc:false,dead:"Claim: /attempt",live:0,url:"https://github.com/revertinc/revert/issues/551",note:"Medium difficulty, open.",d:"2026-11-07"},
-{n:"PayPal AI Hackathon",cat:"Hackathon",plat:"Devpost",rew:67500,rews:"$67,500 ($12k 1st + 4×$5k specials)",kyc:false,dead:"2026-11-12 20:00 UTC",live:1,url:"https://devpost.com/hackathons",note:"Solo-friendly, PayPal sandbox + AI. Our entry: LedgerLoom (natural-language → PayPal Orders/Invoice agent). 5-day sprint.",d:"2026-11-07"},
-{n:"NEAR HACKATHON 2026 — security track",cat:"Hackathon",plat:"nearhackathon.com",rew:55000,rews:"Grand $55K; per-track $10K/$3K/$2K (13 tracks)",kyc:false,dead:"2026-11-14 23:59 UTC",live:1,url:"https://nearhackathon.com",note:"No signup needed. Entry: FUKILLA (burn-after-paying agent wallets) — public repo, 25 unit tests pass, testnet deploy. Needs X demo post + form submit.",d:"2026-11-07"},
+{n:"PayPal AI Hackathon",cat:"Hackathon",plat:"Devpost",rew:67500,rews:"$67,500 ($12k 1st + 4×$5k specials)",kyc:false,dead:"2026-11-12 20:00 UTC",live:0,url:"https://devpost.com/hackathons",note:"Ended 12 Nov 2026. Solo-friendly, PayPal sandbox + AI. Our entry: LedgerLoom (natural-language → PayPal Orders/Invoice agent). 5-day sprint.",d:"2026-11-07"},
+{n:"NEAR HACKATHON 2026 — security track",cat:"Hackathon",plat:"nearhackathon.com",rew:55000,rews:"Grand $55K; per-track $10K/$3K/$2K (13 tracks)",kyc:false,dead:"2026-11-14 23:59 UTC",live:0,url:"https://nearhackathon.com",note:"Ended 14 Nov 2026. No signup needed. Entry: FUKILLA (burn-after-paying agent wallets) — public repo, 35 unit + 2 sandbox tests pass, testnet deploy. Needs X demo post + form submit.",d:"2026-11-07"},
 {n:"Bountycaster: Base sequencer outage proof",cat:"Content/Gig",plat:"Farcaster/Bountycaster",rew:100,rews:"$100 USDC",kyc:false,dead:"~8 days from scan",live:0,url:"https://bountycaster.xyz/bounty/0xf1501d765c414adcd8915170e491ca946fff2e7d",note:"Onchain research, reply with proof in cast thread. Index cached — verify live status before working.",d:"2026-11-07"},
 {n:"Dework dev bounties",cat:"Content/Gig",plat:"Dework",rew:500,rews:"$50–$500 typical, dev $200–$2k",kyc:false,dead:"Rolling",live:0,url:"https://app.dework.xyz/bounties",note:"Wallet/Discord-only login. Payout USDC via Gnosis Safe after DAO approve. Login blocked in our env — apply manually.",d:"2026-11-08"},
 {n:"Zealy no-stake USDC quests",cat:"Content/Gig",plat:"Zealy",rew:50,rews:"12 quests, $0.15–$50 USDC each",kyc:false,dead:"Rolling",live:0,url:"https://zealy.io",note:"USDC auto in-app on claim approval, withdraw ≥$1 to Polygon wallet. Fastest cash of the gig platforms.",d:"2026-11-08"},
@@ -164,7 +169,7 @@ document.getElementById('s-total').textContent=DATA.length;
 document.getElementById('s-max').textContent='$'+(maxRew()>=1e6?(maxRew()/1e6)+'M':(maxRew()/1e3)+'k');
 document.getElementById('s-nokyc').textContent=DATA.filter(x=>!x.kyc).length;
 document.getElementById('s-live').textContent=DATA.filter(x=>x.live).length;
-document.getElementById('stamp').textContent='Last data refresh: 2026-11-08 · '+DATA.length+' listings from '+uniq.length+' platforms';
+document.getElementById('stamp').textContent='Last data refresh: 2026-12-03 · '+DATA.length+' listings from '+uniq.length+' platforms';
 render();
 function copyTop(){
   const top=[...DATA].filter(x=>x.live).concat([...DATA].sort((a,b)=>b.rew-a.rew)).slice(0,5);
