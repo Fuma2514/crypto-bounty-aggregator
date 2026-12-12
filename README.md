@@ -3,8 +3,11 @@
 Single-file static page listing crypto bug bounties, audit contests,
 hackathons and dev bounties. No tracking, no JS frameworks.
 
-Open `index.html` in a browser, or serve it with any static host
-(GitHub Pages works: enable Pages on this repo, branch `main`, root).
+**Live:** https://fuma2514.github.io/crypto-bounty-aggregator/
+
+Open `index.html` in a browser, or serve it with any static host.
+
+> Data snapshot is from 3 Dec 2026 — re-verify every listing on its platform before acting. Fresher curated data: [awesome-live-bounty](https://github.com/Fuma2514/awesome-live-bounty).
 
 ## Data freshness
 
@@ -46,3 +49,7 @@ migrate and close. Always verify scope, reward, KYC and deadline on
 the official platform before doing any testing or submitting.
 Testing must stay inside each program's rules — local forks only
 where the program requires it.
+
+## Hire
+
+Need a scraper, automation script, or bounty-triage tool like this? Fixed price from $35: https://github.com/Fuma2514#hire
